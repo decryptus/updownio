@@ -293,7 +293,10 @@ updated = updownio.service('checks').update(
 )
 ```
 
-## Upgrading from 0.0.7
+## Upgrading from 0.0.x
+
+These notes apply to every 0.0.x release. Versions 0.0.9 and 0.0.10 on PyPI
+ship the same library code as 0.0.7; only their packaging metadata changed.
 
 Public service names and existing method arguments remain supported. Changes:
 
