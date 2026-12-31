@@ -1,7 +1,7 @@
 # Releases and PyPI
 
 The workflow is `.github/workflows/ci.yml` (Tests, version tag and PyPI).
-It runs tests on Python 3.10–3.14, builds source and wheel distributions, and
+It runs tests on Python 3.11–3.14, builds source and wheel distributions, and
 validates documentation. Pull requests cannot publish or create tags.
 
 ## One-time configuration

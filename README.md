@@ -8,7 +8,7 @@ A Python client for the [updown.io REST API](https://updown.io/api).
 Manage checks, retrieve downtime and performance data, configure alert recipients,
 and maintain status pages from Python scripts.
 
-Requires **Python 3.10 or newer**. It is a community client, not a monitoring
+Requires **Python 3.11 or newer**. It is a community client, not a monitoring
 server. Only `requests` is required at runtime.
 
 ## Quick start
@@ -322,7 +322,7 @@ python -m sphinx -W --keep-going -b html docs docs/_build/html
 ```
 
 Tests use simulated responses and a loopback HTTP server. They never create or
-delete real updown.io resources. CI tests Python 3.10–3.14, builds distributions
+delete real updown.io resources. CI tests Python 3.11–3.14, builds distributions
 and documentation, then installs the wheel outside the source directory.
 
 ## Releases
